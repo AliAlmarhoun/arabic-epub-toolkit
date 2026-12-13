@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-epub-toolkit"
+version = "0.1.0"
+description = "Local Arabic text normalization, RTL EPUB 3 generation, and provenance-aware JSONL export"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "Ali Almarhoun"}]
+keywords = ["arabic", "epub", "rtl", "nlp", "rag"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Topic :: Text Processing :: Markup",
+  "Natural Language :: Arabic",
+]
+
+[project.urls]
+Repository = "https://github.com/AliAlmarhoun/arabic-epub-toolkit"
+Issues = "https://github.com/AliAlmarhoun/arabic-epub-toolkit/issues"
+
+[project.scripts]
+aet = "arabic_epub_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
